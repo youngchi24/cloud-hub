@@ -1,0 +1,17 @@
+* { box-sizing: border-box; font-family: system-ui, -apple-system, sans-serif; }
+body { background: #f0f2f5; margin: 0; padding: 20px; color: #1c1e21; }
+.container { max-width: 720px; margin: 0 auto; }
+.login-box { max-width: 380px; margin: 90px auto; background: #fff; padding: 24px; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+.header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; }
+.card { background: #fff; border-radius: 10px; padding: 16px; margin-bottom: 14px; box-shadow: 0 1px 4px rgba(0,0,0,0.06); }
+.badge { display: inline-block; padding: 3px 8px; border-radius: 4px; font-size: 12px; font-weight: bold; color: #fff; background: #0066cc; margin-right: 6px; }
+.time { color: #65676b; font-size: 12px; }
+.msg-body { margin: 10px 0; line-height: 1.4; white-space: pre-wrap; }
+input[type="text"], input[type="password"] { width: 100%; padding: 10px; border: 1px solid #ccd0d5; border-radius: 6px; margin-bottom: 10px; }
+.reply-row { display: flex; gap: 8px; margin-top: 10px; }
+.reply-row input { margin-bottom: 0; flex: 1; }
+button, .btn { padding: 9px 15px; border: none; border-radius: 6px; background: #0066cc; color: #fff; cursor: pointer; text-decoration: none; font-size: 14px; }
+.btn-dark { background: #222; }
+.btn-green { background: #28a745; }
+.alert { background: #d4edda; color: #155724; padding: 10px; border-radius: 6px; margin-bottom: 15px; }
+.qr-img { width: 240px; border: 1px solid #ddd; padding: 8px; border-radius: 8px; }
